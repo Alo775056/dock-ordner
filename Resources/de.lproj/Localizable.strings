@@ -1,0 +1,77 @@
+/* German translation of Dock Ordner. Keys are the English source strings. */
+
+/* Menu & window */
+"New Folder" = "Neuer Ordner";
+"Reload Dock" = "Dock neu laden";
+"Restore Original Dock…" = "Ursprüngliches Dock wiederherstellen …";
+"Show Backups in Finder" = "Sicherungen im Finder zeigen";
+"Quit" = "Beenden";
+
+/* Sidebar */
+"Folders" = "Ordner";
+"1 item" = "1 Objekt";
+"%lld items" = "%lld Objekte";
+"In the Dock" = "Liegt im Dock";
+"Add to Dock" = "Zum Dock hinzufügen";
+"Remove from Dock" = "Aus dem Dock entfernen";
+"Show in Finder" = "Im Finder zeigen";
+"Delete…" = "Löschen …";
+"No Folders Yet" = "Noch keine Ordner";
+"Create a folder, put apps in it and place it in the Dock." = "Lege einen Ordner an, pack Apps hinein und leg ihn ins Dock.";
+
+/* Alerts */
+"Delete Folder?" = "Ordner löschen?";
+"Delete" = "Löschen";
+"Cancel" = "Abbrechen";
+"The folder is removed from the Dock. The apps inside of course stay installed." = "Der Ordner wird aus dem Dock entfernt. Die Apps darin bleiben natürlich installiert.";
+"Restore Original Dock?" = "Ursprüngliches Dock wiederherstellen?";
+"Restore" = "Wiederherstellen";
+"The app section of the Dock is reset to how it was before “Dock Ordner” changed it for the first time." = "Die App-Seite des Docks wird auf den Stand gesetzt, bevor „Dock Ordner“ sie zum ersten Mal geändert hat.";
+"Error" = "Fehler";
+"There is no backup of the original Dock yet." = "Es gibt noch keine Sicherung des ursprünglichen Docks.";
+"Could not create the folder app: %@" = "Ordner-App konnte nicht erzeugt werden: %@";
+"iconutil failed (%d)." = "iconutil ist fehlgeschlagen (%d).";
+"Executable not found." = "Programmdatei nicht gefunden.";
+
+/* Folder editor */
+"The icon has changed – reload the Dock to see it there." = "Das Symbol hat sich geändert – Dock neu laden, damit es im Dock erscheint.";
+"Contents" = "Inhalt";
+"Sort alphabetically" = "Alphabetisch sortieren";
+"File/Folder…" = "Datei/Ordner …";
+"Add Apps…" = "Apps hinzufügen …";
+"Still Empty" = "Noch leer";
+"Use “Add Apps” – or drag apps here from the Finder." = "„Apps hinzufügen“ – oder Programme aus dem Finder hierher ziehen.";
+"You can also drag the icon straight to the spot you want in the Dock." = "Du kannst das Symbol auch direkt an die gewünschte Stelle im Dock ziehen.";
+"or drag the icon into the Dock" = "oder Symbol ins Dock ziehen";
+"Show folder app in Finder" = "Ordner-App im Finder zeigen";
+"Delete folder" = "Ordner löschen";
+"Add" = "Hinzufügen";
+"No longer available" = "Nicht mehr vorhanden";
+"Remove from folder" = "Aus dem Ordner entfernen";
+
+/* Colors */
+"Blue" = "Blau";
+"Purple" = "Lila";
+"Pink" = "Pink";
+"Red" = "Rot";
+"Orange" = "Orange";
+"Yellow" = "Gelb";
+"Green" = "Grün";
+"Teal" = "Türkis";
+"Light" = "Hell";
+"Graphite" = "Graphit";
+
+/* App picker */
+"From the Dock" = "Aus dem Dock";
+"All Apps" = "Alle Programme";
+"Search" = "Suchen";
+"in Dock" = "im Dock";
+"No more apps in the Dock" = "Keine weiteren Apps im Dock";
+"Nothing found" = "Nichts gefunden";
+"Remove selected apps from the Dock (%lld)" = "Ausgewählte Apps aus dem Dock entfernen (%lld)";
+"Add (%lld)" = "Hinzufügen (%lld)";
+
+/* Folder popup */
+"Folder not found" = "Ordner nicht gefunden";
+"Edit folder" = "Ordner bearbeiten";
+"This folder is empty.\nAdd apps in “Dock Ordner”." = "Dieser Ordner ist leer.\nFüge Apps in „Dock Ordner“ hinzu.";
