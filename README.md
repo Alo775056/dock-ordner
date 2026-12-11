@@ -174,3 +174,13 @@ xattr -dr com.apple.quarantine "/Applications/Dock Ordner.app"
 Bevor die App dein Dock zum ersten Mal ändert, legt sie eine Sicherung an. Über **Dock → Ursprüngliches Dock wiederherstellen …** kommst du jederzeit zurück.
 
 Die Oberfläche gibt es auf Deutsch und Englisch, sie richtet sich nach der Systemsprache.
+
+---
+
+<sub>
+
+**AI disclaimer:** This project – code, translations, icons and documentation – was generated with the help of AI (Claude by Anthropic). It has been tested, but please review it before relying on it and use it at your own risk.
+
+**KI-Hinweis:** Dieses Projekt – Code, Übersetzungen, Symbole und Dokumentation – wurde mithilfe von KI (Claude von Anthropic) erstellt. Es wurde getestet, bitte prüfe es trotzdem selbst und nutze es auf eigene Verantwortung.
+
+</sub>
